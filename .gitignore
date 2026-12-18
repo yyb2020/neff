@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+*.Rcheck/
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+
+# demo outputs
+demo/design.json
+demo/estimates.tsv
+demo/calibrated.tsv
+demo/markers.tsv
