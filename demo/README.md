@@ -54,3 +54,11 @@ neff markers lung_macrophage_pseudobulk.tsv.gz lung_macrophage_samples.csv --sou
 The two cell types occur together in 130 donors. The output contains 3,000 genes in each comparison direction.
 
 The results apply to this subset. Testing agreement across studies in the full atlas can change the final tier.
+
+## Test environment and installation time
+
+The demo runs on a standard CPU. It needs no GPU or other special hardware.
+
+We tested neff 1.0.0 on Ubuntu 24.04.3 LTS (x86-64) with Python 3.13.12, pip 26.0.1, setuptools 80.10.2, h5py 3.16.0, NumPy 2.4.4, pandas 2.2.3, SciPy 1.17.1 and requests 2.32.5. We also tested the design check with neffr 1.0.0, R 4.5.3 and stats 4.5.3. The [Python package metadata](../neff-python/pyproject.toml) and [R package metadata](../neff-r/DESCRIPTION) list the minimum versions and optional dependencies.
+
+With dependencies and build tools already installed, local installation took about one second per package (median of three runs, 0.94 s for Python and 1.09 s for R). The Python timing excludes build isolation and dependency installation. A fresh installation takes longer to download and install dependencies.
