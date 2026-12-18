@@ -1,0 +1,15 @@
+Package: neffr
+Type: Package
+Title: Design-Graph Effective Sample Size for Disease Contrasts in Expression Atlases
+Version: 1.0.0
+Authors@R: person("yyb", role = c("aut", "cre"), email = "yangyabing111@163.com")
+Description: Assess whether integrated expression atlases support
+    comparisons between affected and healthy donors. Estimate effective
+    sample size by tissue and cell type, identify confounding by study
+    or batch, and check whether comparisons depend on a single donor.
+    An interface to the optional Python package 'neff' supports gene
+    expression analysis and evaluation of batch correction.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 3.5.0)
+Imports: stats

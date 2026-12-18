@@ -1,0 +1,364 @@
+sample,donor,disease,source,cell_type,tissue,n_cells
+s0000,D0101,normal,Meyer_2021,alveolar macrophage,lung,8665
+s0001,D0232,normal,Zhang_2021,alveolar macrophage,lung,7639
+s0002,D0233,normal,Zhang_2021,alveolar macrophage,lung,7245
+s0003,D0126,pneumonia,Lambrechts_2021,alveolar macrophage,lung,6451
+s0004,D0040,chronic obstructive pulmonary disease,Kaminski_2020,alveolar macrophage,lung,5152
+s0005,D0329,normal,Janssen_2020,alveolar macrophage,lung,4795
+s0006,D0326,normal,Janssen_2020,alveolar macrophage,lung,4765
+s0007,D0333,normal,Janssen_2020,alveolar macrophage,lung,4431
+s0008,D0327,normal,Janssen_2020,alveolar macrophage,lung,4346
+s0009,D0332,normal,Janssen_2020,alveolar macrophage,lung,4207
+s0010,D0426,pulmonary fibrosis,Banovich_Kropski_2020,alveolar macrophage,lung,3753
+s0011,D0330,normal,Janssen_2020,alveolar macrophage,lung,3531
+s0012,D0331,normal,Janssen_2020,alveolar macrophage,lung,3461
+s0013,D0328,normal,Janssen_2020,alveolar macrophage,lung,3308
+s0014,D0021,normal,Kaminski_2020,alveolar macrophage,lung,3236
+s0015,D0101,normal,Meyer_2021,classical monocyte,lung,3233
+s0016,D0469,squamous cell lung carcinoma,Thienpont_2018,alveolar macrophage,lung,3110
+s0017,D0338,interstitial lung disease,Misharin_Budinger_2018,alveolar macrophage,lung,3099
+s0018,D0039,pulmonary fibrosis,Kaminski_2020,alveolar macrophage,lung,3006
+s0019,D0323,lymphangioleiomyomatosis,Xu_2020,alveolar macrophage,lung,2649
+s0020,D0020,normal,Kaminski_2020,alveolar macrophage,lung,2350
+s0021,D0303,normal,Schiller_2021,alveolar macrophage,lung,2349
+s0022,D0045,chronic obstructive pulmonary disease,Kaminski_2020,alveolar macrophage,lung,2335
+s0023,D0065,normal,Kaminski_2020,alveolar macrophage,lung,2177
+s0024,D0231,normal,Janssen_2020,alveolar macrophage,lung,2068
+s0025,D0325,normal,Janssen_2020,alveolar macrophage,lung,2067
+s0026,D0242,pulmonary fibrosis,Misharin_Budinger_2018,alveolar macrophage,lung,2037
+s0027,D0439,COVID-19,Wunderink_2021,alveolar macrophage,lung,2012
+s0028,D0035,normal,Kaminski_2020,alveolar macrophage,lung,1909
+s0029,D0067,pulmonary fibrosis,Kaminski_2020,alveolar macrophage,lung,1837
+s0030,D0337,interstitial lung disease,Misharin_Budinger_2018,alveolar macrophage,lung,1805
+s0031,D0031,chronic obstructive pulmonary disease,Kaminski_2020,alveolar macrophage,lung,1677
+s0032,D0007,pulmonary fibrosis,Kaminski_2020,alveolar macrophage,lung,1597
+s0033,D0034,pulmonary fibrosis,Kaminski_2020,alveolar macrophage,lung,1562
+s0034,D0302,normal,Schiller_2021,alveolar macrophage,lung,1536
+s0035,D0301,normal,Schiller_2021,alveolar macrophage,lung,1520
+s0036,D0016,pulmonary fibrosis,Kaminski_2020,alveolar macrophage,lung,1504
+s0037,D0114,pneumonia,Lambrechts_2021,alveolar macrophage,lung,1489
+s0038,D0300,normal,Schiller_2021,alveolar macrophage,lung,1468
+s0039,D0038,pulmonary fibrosis,Kaminski_2020,alveolar macrophage,lung,1463
+s0040,D0032,chronic obstructive pulmonary disease,Kaminski_2020,alveolar macrophage,lung,1454
+s0041,D0043,chronic obstructive pulmonary disease,Kaminski_2020,alveolar macrophage,lung,1425
+s0042,D0046,chronic obstructive pulmonary disease,Kaminski_2020,alveolar macrophage,lung,1411
+s0043,D0234,normal,Zhang_2021,alveolar macrophage,lung,1390
+s0044,D0324,lymphangioleiomyomatosis,Xu_2020,alveolar macrophage,lung,1382
+s0045,D0429,non-specific interstitial pneumonia,Banovich_Kropski_2020,alveolar macrophage,lung,1359
+s0046,D0252,normal,Schultze_unpubl,alveolar macrophage,lung,1314
+s0047,D0255,COVID-19,Zhang_2021,alveolar macrophage,lung,1312
+s0048,D0065,normal,Kaminski_2020,classical monocyte,lung,1298
+s0049,D0104,normal,Meyer_2021,alveolar macrophage,lung,1272
+s0050,D0262,normal,Sheppard_2020,alveolar macrophage,lung,1251
+s0051,D0030,pulmonary fibrosis,Kaminski_2020,alveolar macrophage,lung,1234
+s0052,D0299,normal,Schiller_2021,alveolar macrophage,lung,1219
+s0053,D0070,chronic obstructive pulmonary disease,Kaminski_2020,alveolar macrophage,lung,1188
+s0054,D0010,pulmonary fibrosis,Kaminski_2020,alveolar macrophage,lung,1130
+s0055,D0015,chronic obstructive pulmonary disease,Kaminski_2020,alveolar macrophage,lung,1105
+s0056,D0068,normal,Kaminski_2020,classical monocyte,lung,1067
+s0057,D0092,normal,Kaminski_2020,alveolar macrophage,lung,1051
+s0058,D0036,pulmonary fibrosis,Kaminski_2020,alveolar macrophage,lung,982
+s0059,D0173,normal,Sun_2020,alveolar macrophage,lung,968
+s0060,D0254,COVID-19,Zhang_2021,alveolar macrophage,lung,960
+s0061,D0079,normal,Teichmann_Meyer_2019,alveolar macrophage,lung,940
+s0062,D0441,COVID-19,Wunderink_2021,classical monocyte,lung,939
+s0063,D0042,chronic obstructive pulmonary disease,Kaminski_2020,alveolar macrophage,lung,928
+s0064,D0170,COVID-19,Budinger_2020,alveolar macrophage,lung,926
+s0065,D0014,pulmonary fibrosis,Kaminski_2020,alveolar macrophage,lung,908
+s0066,D0342,interstitial lung disease,Lafyatis_2019,alveolar macrophage,lung,899
+s0067,D0103,normal,Meyer_2021,alveolar macrophage,lung,891
+s0068,D0425,hypersensitivity pneumonitis,Banovich_Kropski_2020,alveolar macrophage,lung,885
+s0069,D0073,chronic obstructive pulmonary disease,Kaminski_2020,alveolar macrophage,lung,884
+s0070,D0003,normal,Kaminski_2020,alveolar macrophage,lung,881
+s0071,D0066,pulmonary fibrosis,Kaminski_2020,alveolar macrophage,lung,872
+s0072,D0033,pulmonary fibrosis,Kaminski_2020,alveolar macrophage,lung,829
+s0073,D0468,lung adenocarcinoma,Thienpont_2018,alveolar macrophage,lung,825
+s0074,D0102,normal,Meyer_2021,classical monocyte,lung,811
+s0075,D0170,COVID-19,Budinger_2020,classical monocyte,lung,810
+s0076,D0482,pulmonary fibrosis,Schiller_2020,classical monocyte,lung,809
+s0077,D0317,COVID-19,Zhang_2021,classical monocyte,lung,797
+s0078,D0024,normal,Kaminski_2020,alveolar macrophage,lung,774
+s0079,D0006,pulmonary fibrosis,Kaminski_2020,alveolar macrophage,lung,774
+s0080,D0172,normal,Sun_2020,alveolar macrophage,lung,770
+s0081,D0088,normal,Kaminski_2020,alveolar macrophage,lung,749
+s0082,D0251,normal,Schultze_unpubl,alveolar macrophage,lung,746
+s0083,D0091,pulmonary fibrosis,Kaminski_2020,alveolar macrophage,lung,743
+s0084,D0004,pulmonary fibrosis,Kaminski_2020,alveolar macrophage,lung,742
+s0085,D0309,normal,Peer_Massague_2020,alveolar macrophage,lung,738
+s0086,D0090,normal,Kaminski_2020,alveolar macrophage,lung,729
+s0087,D0047,chronic obstructive pulmonary disease,Kaminski_2020,alveolar macrophage,lung,721
+s0088,D0100,normal,Meyer_2021,alveolar macrophage,lung,717
+s0089,D0122,COVID-19,Lambrechts_2021,classical monocyte,lung,712
+s0090,D0063,normal,Kaminski_2020,classical monocyte,lung,711
+s0091,D0123,COVID-19,Lambrechts_2021,classical monocyte,lung,699
+s0092,D0341,interstitial lung disease,Lafyatis_2019,alveolar macrophage,lung,690
+s0093,D0441,COVID-19,Wunderink_2021,alveolar macrophage,lung,670
+s0094,D0041,pulmonary fibrosis,Kaminski_2020,alveolar macrophage,lung,668
+s0095,D0466,lung adenocarcinoma,Thienpont_2018,alveolar macrophage,lung,663
+s0096,D0064,pulmonary fibrosis,Kaminski_2020,alveolar macrophage,lung,658
+s0097,D0042,chronic obstructive pulmonary disease,Kaminski_2020,classical monocyte,lung,644
+s0098,D0440,COVID-19,Wunderink_2021,classical monocyte,lung,643
+s0099,D0389,pulmonary fibrosis,Banovich_Kropski_2020,alveolar macrophage,lung,632
+s0100,D0394,pulmonary sarcoidosis,Banovich_Kropski_2020,alveolar macrophage,lung,626
+s0101,D0131,COVID-19,Lambrechts_2021,classical monocyte,lung,624
+s0102,D0313,normal,Peer_Massague_2020,alveolar macrophage,lung,623
+s0103,D0474,normal,Schiller_2020,alveolar macrophage,lung,609
+s0104,D0120,COVID-19,Lambrechts_2021,classical monocyte,lung,582
+s0105,D0264,normal,Sheppard_2020,classical monocyte,lung,571
+s0106,D0098,normal,Meyer_2021,classical monocyte,lung,570
+s0107,D0026,normal,Kaminski_2020,alveolar macrophage,lung,564
+s0108,D0117,pneumonia,Lambrechts_2021,alveolar macrophage,lung,564
+s0109,D0209,normal,Tata_unpubl,classical monocyte,lung,559
+s0110,D0465,lung adenocarcinoma,Thienpont_2018,alveolar macrophage,lung,525
+s0111,D0433,COVID-19,Wunderink_2021,alveolar macrophage,lung,508
+s0112,D0094,pulmonary fibrosis,Kaminski_2020,alveolar macrophage,lung,505
+s0113,D0079,normal,Teichmann_Meyer_2019,classical monocyte,lung,493
+s0114,D0477,normal,Schiller_2020,alveolar macrophage,lung,490
+s0115,D0087,normal,Kaminski_2020,alveolar macrophage,lung,486
+s0116,D0062,chronic obstructive pulmonary disease,Kaminski_2020,classical monocyte,lung,479
+s0117,D0026,normal,Kaminski_2020,classical monocyte,lung,475
+s0118,D0072,chronic obstructive pulmonary disease,Kaminski_2020,alveolar macrophage,lung,473
+s0119,D0129,COVID-19,Lambrechts_2021,classical monocyte,lung,473
+s0120,D0235,hypersensitivity pneumonitis,Misharin_Budinger_2018,alveolar macrophage,lung,465
+s0121,D0476,normal,Schiller_2020,classical monocyte,lung,454
+s0122,D0299,normal,Schiller_2021,classical monocyte,lung,454
+s0123,D0339,interstitial lung disease,Lafyatis_2019,alveolar macrophage,lung,446
+s0124,D0085,normal,Kaminski_2020,alveolar macrophage,lung,444
+s0125,D0001,normal,Kaminski_2020,classical monocyte,lung,443
+s0126,D0138,COVID-19,Lambrechts_2021,classical monocyte,lung,443
+s0127,D0001,normal,Kaminski_2020,alveolar macrophage,lung,440
+s0128,D0058,pulmonary fibrosis,Kaminski_2020,alveolar macrophage,lung,421
+s0129,D0184,COVID-19,Regev_2021,alveolar macrophage,lung,419
+s0130,D0434,COVID-19,Wunderink_2021,alveolar macrophage,lung,414
+s0131,D0066,pulmonary fibrosis,Kaminski_2020,classical monocyte,lung,413
+s0132,D0025,pulmonary fibrosis,Kaminski_2020,alveolar macrophage,lung,406
+s0133,D0081,pulmonary fibrosis,Kaminski_2020,alveolar macrophage,lung,404
+s0134,D0036,pulmonary fibrosis,Kaminski_2020,classical monocyte,lung,403
+s0135,D0263,normal,Sheppard_2020,classical monocyte,lung,398
+s0136,D0067,pulmonary fibrosis,Kaminski_2020,classical monocyte,lung,397
+s0137,D0124,pneumonia,Lambrechts_2021,alveolar macrophage,lung,383
+s0138,D0442,COVID-19,Wunderink_2021,classical monocyte,lung,382
+s0139,D0131,COVID-19,Lambrechts_2021,alveolar macrophage,lung,379
+s0140,D0046,chronic obstructive pulmonary disease,Kaminski_2020,classical monocyte,lung,372
+s0141,D0392,interstitial lung disease,Banovich_Kropski_2020,classical monocyte,lung,372
+s0142,D0069,pulmonary fibrosis,Kaminski_2020,alveolar macrophage,lung,367
+s0143,D0134,COVID-19,Lambrechts_2021,classical monocyte,lung,366
+s0144,D0003,normal,Kaminski_2020,classical monocyte,lung,364
+s0145,D0100,normal,Meyer_2021,classical monocyte,lung,364
+s0146,D0297,COVID-19,Budinger_2020,alveolar macrophage,lung,362
+s0147,D0339,interstitial lung disease,Lafyatis_2019,classical monocyte,lung,359
+s0148,D0011,pulmonary fibrosis,Kaminski_2020,alveolar macrophage,lung,358
+s0149,D0104,normal,Meyer_2021,classical monocyte,lung,349
+s0150,D0473,normal,Schiller_2020,alveolar macrophage,lung,349
+s0151,D0440,COVID-19,Wunderink_2021,alveolar macrophage,lung,343
+s0152,D0121,COVID-19,Lambrechts_2021,classical monocyte,lung,338
+s0153,D0142,COVID-19,Lambrechts_2021,classical monocyte,lung,332
+s0154,D0098,normal,Meyer_2021,alveolar macrophage,lung,331
+s0155,D0268,normal,Meyer_Nikolic_2022,alveolar macrophage,lung,326
+s0156,D0056,chronic obstructive pulmonary disease,Kaminski_2020,classical monocyte,lung,322
+s0157,D0208,normal,Tata_unpubl,classical monocyte,lung,317
+s0158,D0132,COVID-19,Lambrechts_2021,classical monocyte,lung,313
+s0159,D0297,COVID-19,Budinger_2020,classical monocyte,lung,312
+s0160,D0088,normal,Kaminski_2020,classical monocyte,lung,311
+s0161,D0239,pulmonary fibrosis,Misharin_Budinger_2018,alveolar macrophage,lung,309
+s0162,D0342,interstitial lung disease,Lafyatis_2019,classical monocyte,lung,309
+s0163,D0060,pulmonary fibrosis,Kaminski_2020,alveolar macrophage,lung,304
+s0164,D0021,normal,Kaminski_2020,classical monocyte,lung,302
+s0165,D0116,COVID-19,Lambrechts_2021,classical monocyte,lung,301
+s0166,D0470,pleomorphic carcinoma,Thienpont_2018,alveolar macrophage,lung,300
+s0167,D0103,normal,Meyer_2021,classical monocyte,lung,297
+s0168,D0469,squamous cell lung carcinoma,Thienpont_2018,classical monocyte,lung,293
+s0169,D0039,pulmonary fibrosis,Kaminski_2020,classical monocyte,lung,291
+s0170,D0257,interstitial lung disease,Misharin_Budinger_2018,alveolar macrophage,lung,290
+s0171,D0097,normal,Eils_2020,alveolar macrophage,lung,290
+s0172,D0470,pleomorphic carcinoma,Thienpont_2018,classical monocyte,lung,287
+s0173,D0467,lung large cell carcinoma,Thienpont_2018,alveolar macrophage,lung,286
+s0174,D0289,normal,Meyer_Nikolic_2022,alveolar macrophage,lung,277
+s0175,D0059,pulmonary fibrosis,Kaminski_2020,alveolar macrophage,lung,277
+s0176,D0056,chronic obstructive pulmonary disease,Kaminski_2020,alveolar macrophage,lung,274
+s0177,D0017,normal,Kaminski_2020,alveolar macrophage,lung,274
+s0178,D0340,interstitial lung disease,Lafyatis_2019,classical monocyte,lung,272
+s0179,D0134,COVID-19,Lambrechts_2021,alveolar macrophage,lung,268
+s0180,D0340,interstitial lung disease,Lafyatis_2019,alveolar macrophage,lung,263
+s0181,D0071,chronic obstructive pulmonary disease,Kaminski_2020,classical monocyte,lung,263
+s0182,D0025,pulmonary fibrosis,Kaminski_2020,classical monocyte,lung,259
+s0183,D0392,interstitial lung disease,Banovich_Kropski_2020,alveolar macrophage,lung,251
+s0184,D0012,pulmonary fibrosis,Kaminski_2020,classical monocyte,lung,246
+s0185,D0057,normal,Kaminski_2020,alveolar macrophage,lung,244
+s0186,D0013,chronic obstructive pulmonary disease,Kaminski_2020,classical monocyte,lung,243
+s0187,D0436,COVID-19,Wunderink_2021,alveolar macrophage,lung,242
+s0188,D0484,normal,Schiller_2020,alveolar macrophage,lung,240
+s0189,D0075,normal,Kaminski_2020,classical monocyte,lung,239
+s0190,D0319,COVID-19,Zhang_2021,classical monocyte,lung,235
+s0191,D0264,normal,Sheppard_2020,alveolar macrophage,lung,234
+s0192,D0064,pulmonary fibrosis,Kaminski_2020,classical monocyte,lung,233
+s0193,D0442,COVID-19,Wunderink_2021,alveolar macrophage,lung,225
+s0194,D0204,COVID-19,Regev_2021,alveolar macrophage,lung,225
+s0195,D0465,lung adenocarcinoma,Thienpont_2018,classical monocyte,lung,221
+s0196,D0027,normal,Kaminski_2020,classical monocyte,lung,217
+s0197,D0482,pulmonary fibrosis,Schiller_2020,alveolar macrophage,lung,215
+s0198,D0314,lung adenocarcinoma,Peer_Massague_2020,alveolar macrophage,lung,214
+s0199,D0393,pulmonary fibrosis,Banovich_Kropski_2020,classical monocyte,lung,211
+s0200,D0038,pulmonary fibrosis,Kaminski_2020,classical monocyte,lung,209
+s0201,D0024,normal,Kaminski_2020,classical monocyte,lung,208
+s0202,D0048,normal,Eils_2020,alveolar macrophage,lung,205
+s0203,D0238,pulmonary fibrosis,Sheppard_2020,classical monocyte,lung,202
+s0204,D0335,interstitial lung disease,Sheppard_2020,alveolar macrophage,lung,202
+s0205,D0171,pulmonary fibrosis,Misharin_Budinger_2018,alveolar macrophage,lung,202
+s0206,D0135,pneumonia,Lambrechts_2021,classical monocyte,lung,201
+s0207,D0029,pulmonary fibrosis,Kaminski_2020,classical monocyte,lung,198
+s0208,D0030,pulmonary fibrosis,Kaminski_2020,classical monocyte,lung,197
+s0209,D0435,COVID-19,Wunderink_2021,classical monocyte,lung,197
+s0210,D0073,chronic obstructive pulmonary disease,Kaminski_2020,classical monocyte,lung,195
+s0211,D0464,squamous cell lung carcinoma,Thienpont_2018,alveolar macrophage,lung,195
+s0212,D0068,normal,Kaminski_2020,alveolar macrophage,lung,195
+s0213,D0262,normal,Sheppard_2020,classical monocyte,lung,189
+s0214,D0027,normal,Kaminski_2020,alveolar macrophage,lung,186
+s0215,D0316,COVID-19,Zhang_2021,classical monocyte,lung,181
+s0216,D0183,COVID-19,Regev_2021,classical monocyte,lung,180
+s0217,D0058,pulmonary fibrosis,Kaminski_2020,classical monocyte,lung,180
+s0218,D0022,normal,Eils_2020,alveolar macrophage,lung,177
+s0219,D0298,COVID-19,Budinger_2020,alveolar macrophage,lung,176
+s0220,D0301,normal,Schiller_2021,classical monocyte,lung,175
+s0221,D0037,normal,Eils_2020,alveolar macrophage,lung,174
+s0222,D0093,normal,Kaminski_2020,alveolar macrophage,lung,172
+s0223,D0239,pulmonary fibrosis,Misharin_Budinger_2018,classical monocyte,lung,172
+s0224,D0069,pulmonary fibrosis,Kaminski_2020,classical monocyte,lung,170
+s0225,D0318,COVID-19,Zhang_2021,classical monocyte,lung,169
+s0226,D0241,pulmonary fibrosis,Misharin_Budinger_2018,alveolar macrophage,lung,168
+s0227,D0435,COVID-19,Wunderink_2021,alveolar macrophage,lung,167
+s0228,D0481,pulmonary fibrosis,Schiller_2020,classical monocyte,lung,166
+s0229,D0017,normal,Kaminski_2020,classical monocyte,lung,166
+s0230,D0438,COVID-19,Wunderink_2021,classical monocyte,lung,165
+s0231,D0305,normal,Schiller_2021,alveolar macrophage,lung,163
+s0232,D0388,pulmonary fibrosis,Banovich_Kropski_2020,classical monocyte,lung,159
+s0233,D0023,pulmonary fibrosis,Kaminski_2020,alveolar macrophage,lung,159
+s0234,D0013,chronic obstructive pulmonary disease,Kaminski_2020,alveolar macrophage,lung,155
+s0235,D0391,pulmonary fibrosis,Banovich_Kropski_2020,classical monocyte,lung,153
+s0236,D0015,chronic obstructive pulmonary disease,Kaminski_2020,classical monocyte,lung,153
+s0237,D0019,normal,Kaminski_2020,alveolar macrophage,lung,153
+s0238,D0004,pulmonary fibrosis,Kaminski_2020,classical monocyte,lung,153
+s0239,D0429,non-specific interstitial pneumonia,Banovich_Kropski_2020,classical monocyte,lung,152
+s0240,D0315,normal,Peer_Massague_2020,classical monocyte,lung,151
+s0241,D0433,COVID-19,Wunderink_2021,classical monocyte,lung,149
+s0242,D0324,lymphangioleiomyomatosis,Xu_2020,classical monocyte,lung,148
+s0243,D0045,chronic obstructive pulmonary disease,Kaminski_2020,classical monocyte,lung,147
+s0244,D0309,lung adenocarcinoma,Peer_Massague_2020,alveolar macrophage,lung,147
+s0245,D0471,normal,Schiller_2020,alveolar macrophage,lung,147
+s0246,D0439,COVID-19,Wunderink_2021,classical monocyte,lung,146
+s0247,D0146,COVID-19,Lambrechts_2021,classical monocyte,lung,142
+s0248,D0304,normal,Schiller_2021,classical monocyte,lung,140
+s0249,D0323,lymphangioleiomyomatosis,Xu_2020,classical monocyte,lung,138
+s0250,D0047,chronic obstructive pulmonary disease,Kaminski_2020,classical monocyte,lung,138
+s0251,D0041,pulmonary fibrosis,Kaminski_2020,classical monocyte,lung,137
+s0252,D0005,pulmonary fibrosis,Kaminski_2020,alveolar macrophage,lung,135
+s0253,D0475,normal,Schiller_2020,alveolar macrophage,lung,133
+s0254,D0002,normal,Kaminski_2020,alveolar macrophage,lung,133
+s0255,D0020,normal,Kaminski_2020,classical monocyte,lung,132
+s0256,D0034,pulmonary fibrosis,Kaminski_2020,classical monocyte,lung,129
+s0257,D0394,pulmonary sarcoidosis,Banovich_Kropski_2020,classical monocyte,lung,128
+s0258,D0177,COVID-19,Regev_2021,classical monocyte,lung,128
+s0259,D0437,COVID-19,Wunderink_2021,classical monocyte,lung,128
+s0260,D0317,COVID-19,Zhang_2021,alveolar macrophage,lung,126
+s0261,D0136,pneumonia,Lambrechts_2021,alveolar macrophage,lung,126
+s0262,D0252,normal,Schultze_unpubl,classical monocyte,lung,126
+s0263,D0466,lung adenocarcinoma,Thienpont_2018,classical monocyte,lung,125
+s0264,D0129,COVID-19,Lambrechts_2021,alveolar macrophage,lung,124
+s0265,D0044,normal,Kaminski_2020,alveolar macrophage,lung,124
+s0266,D0006,pulmonary fibrosis,Kaminski_2020,classical monocyte,lung,122
+s0267,D0393,pulmonary fibrosis,Banovich_Kropski_2020,alveolar macrophage,lung,121
+s0268,D0071,chronic obstructive pulmonary disease,Kaminski_2020,alveolar macrophage,lung,120
+s0269,D0005,pulmonary fibrosis,Kaminski_2020,classical monocyte,lung,119
+s0270,D0316,COVID-19,Zhang_2021,alveolar macrophage,lung,118
+s0271,D0115,pneumonia,Lambrechts_2021,alveolar macrophage,lung,118
+s0272,D0436,COVID-19,Wunderink_2021,classical monocyte,lung,115
+s0273,D0210,normal,Tata_unpubl,classical monocyte,lung,115
+s0274,D0075,normal,Kaminski_2020,alveolar macrophage,lung,115
+s0275,D0040,chronic obstructive pulmonary disease,Kaminski_2020,classical monocyte,lung,111
+s0276,D0443,normal,Eils_2020,alveolar macrophage,lung,109
+s0277,D0102,normal,Meyer_2021,alveolar macrophage,lung,109
+s0278,D0425,hypersensitivity pneumonitis,Banovich_Kropski_2020,classical monocyte,lung,107
+s0279,D0178,COVID-19,Regev_2021,classical monocyte,lung,104
+s0280,D0094,pulmonary fibrosis,Kaminski_2020,classical monocyte,lung,103
+s0281,D0243,normal,Eils_2020,alveolar macrophage,lung,103
+s0282,D0313,normal,Peer_Massague_2020,classical monocyte,lung,102
+s0283,D0063,normal,Kaminski_2020,alveolar macrophage,lung,102
+s0284,D0023,pulmonary fibrosis,Kaminski_2020,classical monocyte,lung,100
+s0285,D0302,normal,Schiller_2021,classical monocyte,lung,100
+s0286,D0483,normal,Schiller_2020,classical monocyte,lung,100
+s0287,D0300,normal,Schiller_2021,classical monocyte,lung,99
+s0288,D0298,COVID-19,Budinger_2020,classical monocyte,lung,98
+s0289,D0031,chronic obstructive pulmonary disease,Kaminski_2020,classical monocyte,lung,97
+s0290,D0011,pulmonary fibrosis,Kaminski_2020,classical monocyte,lung,96
+s0291,D0062,chronic obstructive pulmonary disease,Kaminski_2020,alveolar macrophage,lung,95
+s0292,D0057,normal,Kaminski_2020,classical monocyte,lung,94
+s0293,D0060,pulmonary fibrosis,Kaminski_2020,classical monocyte,lung,93
+s0294,D0096,chronic obstructive pulmonary disease,Kaminski_2020,classical monocyte,lung,92
+s0295,D0478,normal,Schiller_2020,classical monocyte,lung,92
+s0296,D0033,pulmonary fibrosis,Kaminski_2020,classical monocyte,lung,90
+s0297,D0118,pneumonia,Lambrechts_2021,alveolar macrophage,lung,90
+s0298,D0192,COVID-19,Regev_2021,alveolar macrophage,lung,89
+s0299,D0237,pulmonary fibrosis,Sheppard_2020,classical monocyte,lung,88
+s0300,D0483,normal,Schiller_2020,alveolar macrophage,lung,88
+s0301,D0118,pneumonia,Lambrechts_2021,classical monocyte,lung,87
+s0302,D0128,COVID-19,Lambrechts_2021,alveolar macrophage,lung,87
+s0303,D0428,pulmonary fibrosis,Banovich_Kropski_2020,classical monocyte,lung,86
+s0304,D0089,normal,Kaminski_2020,classical monocyte,lung,86
+s0305,D0472,pulmonary fibrosis,Schiller_2020,classical monocyte,lung,85
+s0306,D0238,pulmonary fibrosis,Sheppard_2020,alveolar macrophage,lung,85
+s0307,D0468,lung adenocarcinoma,Thienpont_2018,classical monocyte,lung,84
+s0308,D0432,pulmonary fibrosis,Banovich_Kropski_2020,alveolar macrophage,lung,83
+s0309,D0235,hypersensitivity pneumonitis,Misharin_Budinger_2018,classical monocyte,lung,83
+s0310,D0174,normal,Sun_2020,classical monocyte,lung,81
+s0311,D0010,pulmonary fibrosis,Kaminski_2020,classical monocyte,lung,79
+s0312,D0467,lung large cell carcinoma,Thienpont_2018,classical monocyte,lung,79
+s0313,D0070,chronic obstructive pulmonary disease,Kaminski_2020,classical monocyte,lung,78
+s0314,D0337,interstitial lung disease,Misharin_Budinger_2018,classical monocyte,lung,77
+s0315,D0085,normal,Kaminski_2020,classical monocyte,lung,77
+s0316,D0427,pulmonary fibrosis,Banovich_Kropski_2020,classical monocyte,lung,75
+s0317,D0206,COVID-19,Regev_2021,classical monocyte,lung,75
+s0318,D0043,chronic obstructive pulmonary disease,Kaminski_2020,classical monocyte,lung,75
+s0319,D0305,normal,Schiller_2021,classical monocyte,lung,75
+s0320,D0338,interstitial lung disease,Misharin_Budinger_2018,classical monocyte,lung,74
+s0321,D0481,pulmonary fibrosis,Schiller_2020,alveolar macrophage,lung,73
+s0322,D0180,normal,Sun_2020,alveolar macrophage,lung,71
+s0323,D0179,COVID-19,Regev_2021,alveolar macrophage,lung,71
+s0324,D0008,normal,Kaminski_2020,alveolar macrophage,lung,70
+s0325,D0092,normal,Kaminski_2020,classical monocyte,lung,70
+s0326,D0122,COVID-19,Lambrechts_2021,alveolar macrophage,lung,68
+s0327,D0029,pulmonary fibrosis,Kaminski_2020,alveolar macrophage,lung,68
+s0328,D0096,chronic obstructive pulmonary disease,Kaminski_2020,alveolar macrophage,lung,68
+s0329,D0012,pulmonary fibrosis,Kaminski_2020,alveolar macrophage,lung,67
+s0330,D0427,pulmonary fibrosis,Banovich_Kropski_2020,alveolar macrophage,lung,66
+s0331,D0105,normal,Eils_2020,alveolar macrophage,lung,66
+s0332,D0145,pneumonia,Lambrechts_2021,alveolar macrophage,lung,66
+s0333,D0478,normal,Schiller_2020,alveolar macrophage,lung,65
+s0334,D0389,pulmonary fibrosis,Banovich_Kropski_2020,classical monocyte,lung,65
+s0335,D0320,normal,Eils_2020,alveolar macrophage,lung,65
+s0336,D0173,normal,Sun_2020,classical monocyte,lung,65
+s0337,D0335,interstitial lung disease,Sheppard_2020,classical monocyte,lung,65
+s0338,D0095,pulmonary fibrosis,Kaminski_2020,alveolar macrophage,lung,62
+s0339,D0014,pulmonary fibrosis,Kaminski_2020,classical monocyte,lung,61
+s0340,D0479,normal,Schiller_2020,alveolar macrophage,lung,61
+s0341,D0479,normal,Schiller_2020,classical monocyte,lung,61
+s0342,D0391,pulmonary fibrosis,Banovich_Kropski_2020,alveolar macrophage,lung,61
+s0343,D0309,normal,Peer_Massague_2020,classical monocyte,lung,60
+s0344,D0303,normal,Schiller_2021,classical monocyte,lung,60
+s0345,D0207,COVID-19,Regev_2021,alveolar macrophage,lung,59
+s0346,D0431,pulmonary fibrosis,Banovich_Kropski_2020,alveolar macrophage,lung,59
+s0347,D0471,normal,Schiller_2020,classical monocyte,lung,58
+s0348,D0018,normal,Kaminski_2020,classical monocyte,lung,58
+s0349,D0181,COVID-19,Regev_2021,classical monocyte,lung,58
+s0350,D0117,pneumonia,Lambrechts_2021,classical monocyte,lung,57
+s0351,D0125,pneumonia,Lambrechts_2021,alveolar macrophage,lung,57
+s0352,D0190,normal,Sun_2020,alveolar macrophage,lung,56
+s0353,D0287,normal,Meyer_Nikolic_2022,alveolar macrophage,lung,56
+s0354,D0081,pulmonary fibrosis,Kaminski_2020,classical monocyte,lung,54
+s0355,D0114,pneumonia,Lambrechts_2021,classical monocyte,lung,54
+s0356,D0204,COVID-19,Regev_2021,classical monocyte,lung,53
+s0357,D0237,pulmonary fibrosis,Sheppard_2020,alveolar macrophage,lung,53
+s0358,D0035,normal,Kaminski_2020,classical monocyte,lung,52
+s0359,D0257,interstitial lung disease,Misharin_Budinger_2018,classical monocyte,lung,51
+s0360,D0099,normal,Meyer_2021,classical monocyte,lung,51
+s0361,D0341,interstitial lung disease,Lafyatis_2019,classical monocyte,lung,50
+s0362,D0336,normal,Eils_2020,alveolar macrophage,lung,50

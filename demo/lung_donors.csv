@@ -1,0 +1,485 @@
+donor_id,disease,study
+D0212,normal,Misharin_Budinger_2018
+D0447,normal,Gomperts_2021
+D0410,normal,Banovich_Kropski_2020
+D0174,normal,Sun_2020
+D0482,pulmonary fibrosis,Schiller_2020
+D0453,normal,Krasnow_2020
+D0469,squamous cell lung carcinoma,Thienpont_2018
+D0376,normal,Banovich_Kropski_2020
+D0179,COVID-19,Regev_2021
+D0268,normal,Meyer_Nikolic_2022
+D0313,lung adenocarcinoma,Peer_Massague_2020
+D0101,normal,Meyer_2021
+D0317,COVID-19,Zhang_2021
+D0197,normal,Barbry_Leroy_2020
+D0056,chronic obstructive pulmonary disease,Kaminski_2020
+D0172,normal,Sun_2020
+D0012,pulmonary fibrosis,Kaminski_2020
+D0086,normal,Meyer_2019
+D0373,normal,Seibold_2020
+D0314,lung adenocarcinoma,Peer_Massague_2020
+D0045,chronic obstructive pulmonary disease,Kaminski_2020
+D0454,normal,Krasnow_2020
+D0051,normal,Jain_Misharin_2021
+D0103,normal,Meyer_2021
+D0088,normal,Kaminski_2020
+D0468,lung adenocarcinoma,Thienpont_2018
+D0196,normal,Barbry_Leroy_2020
+D0424,pulmonary sarcoidosis,Banovich_Kropski_2020
+D0098,normal,Meyer_2021
+D0024,normal,Kaminski_2020
+D0481,pulmonary fibrosis,Schiller_2020
+D0100,normal,Meyer_2021
+D0187,COVID-19,Regev_2021
+D0126,pneumonia,Lambrechts_2021
+D0476,normal,Schiller_2020
+D0323,lymphangioleiomyomatosis,Xu_2020
+D0374,normal,Seibold_2020
+D0465,lung adenocarcinoma,Thienpont_2018
+D0273,normal,Meyer_Nikolic_2022
+D0201,normal,Barbry_Leroy_2020
+D0191,normal,Duong_lungMAP_unpubl
+D0055,normal,Jain_Misharin_2021
+D0046,chronic obstructive pulmonary disease,Kaminski_2020
+D0279,normal,Meyer_Nikolic_2022
+D0413,normal,Banovich_Kropski_2020
+D0223,normal,Nawijn_2021
+D0336,normal,Eils_2020
+D0427,pulmonary fibrosis,Banovich_Kropski_2020
+D0295,normal,Misharin_2021
+D0021,normal,Kaminski_2020
+D0283,normal,Meyer_Nikolic_2022
+D0252,normal,Schultze_unpubl
+D0307,lung adenocarcinoma,Peer_Massague_2020
+D0466,lung adenocarcinoma,Thienpont_2018
+D0194,normal,Barbry_Leroy_2020
+D0461,normal,Lafyatis_Rojas_2019
+D0009,pulmonary fibrosis,Kaminski_2020
+D0316,COVID-19,Zhang_2021
+D0455,normal,Krasnow_2020
+D0054,normal,Jain_Misharin_2021
+D0298,COVID-19,Budinger_2020
+D0181,COVID-19,Regev_2021
+D0117,pneumonia,Lambrechts_2021
+D0426,pulmonary fibrosis,Banovich_Kropski_2020
+D0036,pulmonary fibrosis,Kaminski_2020
+D0372,normal,Seibold_2020
+D0327,normal,Janssen_2020
+D0068,normal,Kaminski_2020
+D0299,normal,Schiller_2021
+D0216,normal,Misharin_Budinger_2018
+D0338,interstitial lung disease,Misharin_Budinger_2018
+D0380,normal,Banovich_Kropski_2020
+D0378,normal,Banovich_Kropski_2020
+D0106,normal,Meyer_Nikolic_2022
+D0428,pulmonary fibrosis,Banovich_Kropski_2020
+D0170,COVID-19,Budinger_2020
+D0297,COVID-19,Budinger_2020
+D0393,pulmonary fibrosis,Banovich_Kropski_2020
+D0241,pulmonary fibrosis,Misharin_Budinger_2018
+D0184,COVID-19,Regev_2021
+D0462,normal,Lafyatis_Rojas_2019
+D0213,normal,Misharin_Budinger_2018
+D0159,cystic fibrosis,Gomperts_2021
+D0332,normal,Janssen_2020
+D0198,normal,Barbry_Leroy_2020
+D0264,normal,Sheppard_2020
+D0206,COVID-19,Regev_2021
+D0052,normal,Jain_Misharin_2021
+D0359,chronic rhinitis,Shalek_2018
+D0382,normal,Banovich_Kropski_2020
+D0231,normal,Janssen_2020
+D0208,normal,Tata_unpubl
+D0256,COVID-19,Zhang_2021
+D0102,normal,Meyer_2021
+D0441,COVID-19,Wunderink_2021
+D0438,COVID-19,Wunderink_2021
+D0199,normal,Barbry_Leroy_2020
+D0240,pulmonary fibrosis,Misharin_Budinger_2018
+D0152,cystic fibrosis,Gomperts_2021
+D0037,normal,Eils_2020
+D0367,normal,Seibold_2020
+D0464,squamous cell lung carcinoma,Thienpont_2018
+D0094,pulmonary fibrosis,Kaminski_2020
+D0214,normal,Misharin_Budinger_2018
+D0311,lung adenocarcinoma,Peer_Massague_2020
+D0396,normal,Banovich_Kropski_2020
+D0371,normal,Seibold_2020
+D0236,pulmonary fibrosis,Sheppard_2020
+D0237,pulmonary fibrosis,Sheppard_2020
+D0001,normal,Kaminski_2020
+D0395,normal,Banovich_Kropski_2020
+D0121,COVID-19,Lambrechts_2021
+D0202,normal,Barbry_Leroy_2020
+D0042,chronic obstructive pulmonary disease,Kaminski_2020
+D0104,normal,Meyer_2021
+D0309,normal,Peer_Massague_2020
+D0308,lung adenocarcinoma,Peer_Massague_2020
+D0406,normal,Banovich_Kropski_2020
+D0409,normal,Banovich_Kropski_2020
+D0230,normal,Nawijn_2021
+D0270,normal,Meyer_Nikolic_2022
+D0004,pulmonary fibrosis,Kaminski_2020
+D0392,interstitial lung disease,Banovich_Kropski_2020
+D0242,pulmonary fibrosis,Misharin_Budinger_2018
+D0084,normal,Meyer_2019
+D0033,pulmonary fibrosis,Kaminski_2020
+D0233,normal,Zhang_2021
+D0310,lung adenocarcinoma,Peer_Massague_2020
+D0219,normal,Sims_2019
+D0043,chronic obstructive pulmonary disease,Kaminski_2020
+D0304,normal,Schiller_2021
+D0284,normal,Meyer_Nikolic_2022
+D0281,normal,Meyer_Nikolic_2022
+D0435,COVID-19,Wunderink_2021
+D0137,pneumonia,Lambrechts_2021
+D0032,chronic obstructive pulmonary disease,Kaminski_2020
+D0320,normal,Eils_2020
+D0083,normal,Meyer_2019
+D0023,pulmonary fibrosis,Kaminski_2020
+D0389,pulmonary fibrosis,Banovich_Kropski_2020
+D0329,normal,Janssen_2020
+D0324,lymphangioleiomyomatosis,Xu_2020
+D0342,interstitial lung disease,Lafyatis_2019
+D0013,chronic obstructive pulmonary disease,Kaminski_2020
+D0204,COVID-19,Regev_2021
+D0403,normal,Banovich_Kropski_2020
+D0079,normal,Teichmann_Meyer_2019
+D0003,normal,Kaminski_2020
+D0354,chronic rhinitis,Shalek_2018
+D0047,chronic obstructive pulmonary disease,Kaminski_2020
+D0182,normal,Sun_2020
+D0470,pleomorphic carcinoma,Thienpont_2018
+D0399,normal,Banovich_Kropski_2020
+D0325,normal,Janssen_2020
+D0355,chronic rhinitis,Shalek_2018
+D0029,pulmonary fibrosis,Kaminski_2020
+D0339,interstitial lung disease,Lafyatis_2019
+D0173,normal,Sun_2020
+D0016,pulmonary fibrosis,Kaminski_2020
+D0331,normal,Janssen_2020
+D0467,lung large cell carcinoma,Thienpont_2018
+D0261,normal,Gomperts_2021
+D0224,normal,Nawijn_2021
+D0417,normal,Banovich_Kropski_2020
+D0300,normal,Schiller_2021
+D0368,normal,Seibold_2020
+D0209,normal,Tata_unpubl
+D0337,interstitial lung disease,Misharin_Budinger_2018
+D0229,normal,Nawijn_2021
+D0351,chronic rhinitis,Shalek_2018
+D0034,pulmonary fibrosis,Kaminski_2020
+D0044,normal,Kaminski_2020
+D0228,normal,Nawijn_2021
+D0404,normal,Banovich_Kropski_2020
+D0080,normal,Teichmann_Meyer_2019
+D0058,pulmonary fibrosis,Kaminski_2020
+D0188,normal,Sun_2020
+D0386,normal,Banovich_Kropski_2020
+D0267,normal,Meyer_Nikolic_2022
+D0259,normal,Gomperts_2021
+D0460,normal,Lafyatis_Rojas_2019
+D0352,chronic rhinitis,Shalek_2018
+D0166,cystic fibrosis,Gomperts_2021
+D0128,COVID-19,Lambrechts_2021
+D0210,normal,Tata_unpubl
+D0263,normal,Sheppard_2020
+D0419,normal,Banovich_Kropski_2020
+D0408,normal,Banovich_Kropski_2020
+D0274,normal,Meyer_Nikolic_2022
+D0328,normal,Janssen_2020
+D0361,normal,Seibold_2020
+D0185,normal,Sun_2020
+D0294,normal,Misharin_2021
+D0220,normal,Sims_2019
+D0071,chronic obstructive pulmonary disease,Kaminski_2020
+D0200,normal,Barbry_Leroy_2020
+D0287,normal,Meyer_Nikolic_2022
+D0077,normal,Teichmann_Meyer_2019
+D0394,pulmonary sarcoidosis,Banovich_Kropski_2020
+D0053,normal,Jain_Misharin_2021
+D0175,normal,Sun_2020
+D0211,normal,Misharin_Budinger_2018
+D0049,normal,Jain_Misharin_2021
+D0031,chronic obstructive pulmonary disease,Kaminski_2020
+D0458,normal,Lafyatis_Rojas_2019
+D0350,chronic rhinitis,Shalek_2018
+D0333,normal,Janssen_2020
+D0340,interstitial lung disease,Lafyatis_2019
+D0065,normal,Kaminski_2020
+D0439,COVID-19,Wunderink_2021
+D0067,pulmonary fibrosis,Kaminski_2020
+D0418,normal,Banovich_Kropski_2020
+D0484,normal,Schiller_2020
+D0365,normal,Seibold_2020
+D0192,COVID-19,Regev_2021
+D0011,pulmonary fibrosis,Kaminski_2020
+D0082,normal,Teichmann_Meyer_2019
+D0306,normal,Eils_2020
+D0238,pulmonary fibrosis,Sheppard_2020
+D0066,pulmonary fibrosis,Kaminski_2020
+D0278,normal,Meyer_Nikolic_2022
+D0026,normal,Kaminski_2020
+D0269,normal,Meyer_Nikolic_2022
+D0022,normal,Eils_2020
+D0303,normal,Schiller_2021
+D0040,chronic obstructive pulmonary disease,Kaminski_2020
+D0069,pulmonary fibrosis,Kaminski_2020
+D0296,normal,Eils_2020
+D0334,interstitial lung disease,Sheppard_2020
+D0384,normal,Banovich_Kropski_2020
+D0257,interstitial lung disease,Misharin_Budinger_2018
+D0035,normal,Kaminski_2020
+D0471,normal,Schiller_2020
+D0434,COVID-19,Wunderink_2021
+D0433,COVID-19,Wunderink_2021
+D0167,normal,Gomperts_2021
+D0193,normal,Barbry_Leroy_2020
+D0006,pulmonary fibrosis,Kaminski_2020
+D0105,normal,Eils_2020
+D0262,normal,Sheppard_2020
+D0113,pneumonia,Lambrechts_2021
+D0178,COVID-19,Regev_2021
+D0425,hypersensitivity pneumonitis,Banovich_Kropski_2020
+D0183,COVID-19,Regev_2021
+D0059,pulmonary fibrosis,Kaminski_2020
+D0063,normal,Kaminski_2020
+D0090,normal,Kaminski_2020
+D0146,COVID-19,Lambrechts_2021
+D0203,COVID-19,Regev_2021
+D0120,COVID-19,Lambrechts_2021
+D0176,COVID-19,Regev_2021
+D0440,COVID-19,Wunderink_2021
+D0096,chronic obstructive pulmonary disease,Kaminski_2020
+D0064,pulmonary fibrosis,Kaminski_2020
+D0222,normal,Nawijn_2021
+D0081,pulmonary fibrosis,Kaminski_2020
+D0414,normal,Banovich_Kropski_2020
+D0363,normal,Seibold_2020
+D0444,normal,Gomperts_2021
+D0215,normal,Misharin_Budinger_2018
+D0370,normal,Seibold_2020
+D0218,normal,Misharin_Budinger_2018
+D0416,normal,Banovich_Kropski_2020
+D0358,normal,Shalek_2018
+D0111,normal,Meyer_Nikolic_2022
+D0073,chronic obstructive pulmonary disease,Kaminski_2020
+D0446,normal,Gomperts_2021
+D0362,normal,Seibold_2020
+D0232,normal,Zhang_2021
+D0364,normal,Seibold_2020
+D0442,COVID-19,Wunderink_2021
+D0085,normal,Kaminski_2020
+D0275,normal,Meyer_Nikolic_2022
+D0391,pulmonary fibrosis,Banovich_Kropski_2020
+D0177,COVID-19,Regev_2021
+D0050,normal,Jain_Misharin_2021
+D0186,COVID-19,Regev_2021
+D0258,cystic fibrosis,Gomperts_2021
+D0039,pulmonary fibrosis,Kaminski_2020
+D0472,pulmonary fibrosis,Schiller_2020
+D0375,normal,Banovich_Kropski_2020
+D0301,normal,Schiller_2021
+D0095,pulmonary fibrosis,Kaminski_2020
+D0030,pulmonary fibrosis,Kaminski_2020
+D0272,normal,Meyer_Nikolic_2022
+D0124,pneumonia,Lambrechts_2021
+D0190,normal,Sun_2020
+D0127,COVID-19,Lambrechts_2021
+D0429,non-specific interstitial pneumonia,Banovich_Kropski_2020
+D0041,pulmonary fibrosis,Kaminski_2020
+D0122,COVID-19,Lambrechts_2021
+D0217,normal,Misharin_Budinger_2018
+D0060,pulmonary fibrosis,Kaminski_2020
+D0450,normal,Gomperts_2021
+D0402,normal,Banovich_Kropski_2020
+D0292,normal,Meyer_Nikolic_2022
+D0443,normal,Eils_2020
+D0277,normal,Meyer_Nikolic_2022
+D0207,COVID-19,Regev_2021
+D0015,chronic obstructive pulmonary disease,Kaminski_2020
+D0141,COVID-19,Lambrechts_2021
+D0343,chronic rhinitis,Shalek_2018
+D0353,chronic rhinitis,Shalek_2018
+D0288,normal,Meyer_Nikolic_2022
+D0115,pneumonia,Lambrechts_2021
+D0070,chronic obstructive pulmonary disease,Kaminski_2020
+D0243,normal,Eils_2020
+D0326,normal,Janssen_2020
+D0341,interstitial lung disease,Lafyatis_2019
+D0157,normal,Gomperts_2021
+D0289,normal,Meyer_Nikolic_2022
+D0432,pulmonary fibrosis,Banovich_Kropski_2020
+D0078,normal,Teichmann_Meyer_2019
+D0360,normal,Shalek_2018
+D0014,pulmonary fibrosis,Kaminski_2020
+D0227,normal,Nawijn_2021
+D0437,COVID-19,Wunderink_2021
+D0366,normal,Seibold_2020
+D0412,normal,Banovich_Kropski_2020
+D0390,pulmonary fibrosis,Banovich_Kropski_2020
+D0255,COVID-19,Zhang_2021
+D0282,normal,Meyer_Nikolic_2022
+D0125,pneumonia,Lambrechts_2021
+D0010,pulmonary fibrosis,Kaminski_2020
+D0020,normal,Kaminski_2020
+D0119,COVID-19,Lambrechts_2021
+D0407,normal,Banovich_Kropski_2020
+D0452,normal,Gomperts_2021
+D0116,COVID-19,Lambrechts_2021
+D0154,normal,Gomperts_2021
+D0315,normal,Peer_Massague_2020
+D0038,pulmonary fibrosis,Kaminski_2020
+D0151,normal,Gomperts_2021
+D0162,normal,Gomperts_2021
+D0246,cystic fibrosis,Gomperts_2021
+D0285,normal,Meyer_Nikolic_2022
+D0171,pulmonary fibrosis,Misharin_Budinger_2018
+D0145,pneumonia,Lambrechts_2021
+D0087,normal,Kaminski_2020
+D0025,pulmonary fibrosis,Kaminski_2020
+D0118,pneumonia,Lambrechts_2021
+D0205,COVID-19,Regev_2021
+D0475,normal,Schiller_2020
+D0397,normal,Banovich_Kropski_2020
+D0430,pulmonary fibrosis,Banovich_Kropski_2020
+D0089,normal,Kaminski_2020
+D0195,normal,Barbry_Leroy_2020
+D0142,COVID-19,Lambrechts_2021
+D0383,normal,Banovich_Kropski_2020
+D0134,COVID-19,Lambrechts_2021
+D0369,normal,Seibold_2020
+D0048,normal,Eils_2020
+D0123,COVID-19,Lambrechts_2021
+D0153,normal,Gomperts_2021
+D0322,COVID-19,Zhang_2021
+D0483,normal,Schiller_2020
+D0138,COVID-19,Lambrechts_2021
+D0473,normal,Schiller_2020
+D0112,normal,Meyer_Nikolic_2022
+D0180,normal,Sun_2020
+D0463,squamous cell lung carcinoma,Thienpont_2018
+D0459,normal,Lafyatis_Rojas_2019
+D0108,normal,Meyer_Nikolic_2022
+D0133,COVID-19,Lambrechts_2021
+D0136,pneumonia,Lambrechts_2021
+D0271,normal,Meyer_Nikolic_2022
+D0347,chronic rhinitis,Shalek_2018
+D0163,normal,Gomperts_2021
+D0130,COVID-19,Lambrechts_2021
+D0131,COVID-19,Lambrechts_2021
+D0150,normal,Gomperts_2021
+D0312,lung adenocarcinoma,Peer_Massague_2020
+D0302,normal,Schiller_2021
+D0057,normal,Kaminski_2020
+D0140,COVID-19,Lambrechts_2021
+D0226,normal,Nawijn_2021
+D0027,normal,Kaminski_2020
+D0235,hypersensitivity pneumonitis,Misharin_Budinger_2018
+D0110,normal,Meyer_Nikolic_2022
+D0387,normal,Banovich_Kropski_2020
+D0478,normal,Schiller_2020
+D0169,cystic fibrosis,Gomperts_2021
+D0436,COVID-19,Wunderink_2021
+D0254,COVID-19,Zhang_2021
+D0164,cystic fibrosis,Gomperts_2021
+D0225,normal,Nawijn_2021
+D0385,normal,Banovich_Kropski_2020
+D0305,normal,Schiller_2021
+D0318,COVID-19,Zhang_2021
+D0335,interstitial lung disease,Sheppard_2020
+D0107,normal,Meyer_Nikolic_2022
+D0379,normal,Banovich_Kropski_2020
+D0330,normal,Janssen_2020
+D0005,pulmonary fibrosis,Kaminski_2020
+D0251,normal,Schultze_unpubl
+D0451,normal,Gomperts_2021
+D0061,pulmonary fibrosis,Kaminski_2020
+D0239,pulmonary fibrosis,Misharin_Budinger_2018
+D0388,pulmonary fibrosis,Banovich_Kropski_2020
+D0348,chronic rhinitis,Shalek_2018
+D0007,pulmonary fibrosis,Kaminski_2020
+D0091,pulmonary fibrosis,Kaminski_2020
+D0114,pneumonia,Lambrechts_2021
+D0276,normal,Meyer_Nikolic_2022
+D0421,pulmonary fibrosis,Banovich_Kropski_2020
+D0400,normal,Banovich_Kropski_2020
+D0280,normal,Meyer_Nikolic_2022
+D0148,cystic fibrosis,Gomperts_2021
+D0349,chronic rhinitis,Shalek_2018
+D0248,cystic fibrosis,Gomperts_2021
+D0423,non-specific interstitial pneumonia,Banovich_Kropski_2020
+D0321,COVID-19,Zhang_2021
+D0445,normal,Gomperts_2021
+D0155,cystic fibrosis,Gomperts_2021
+D0345,chronic rhinitis,Shalek_2018
+D0097,normal,Eils_2020
+D0132,COVID-19,Lambrechts_2021
+D0109,normal,Meyer_Nikolic_2022
+D0265,normal,Meyer_Nikolic_2022
+D0129,COVID-19,Lambrechts_2021
+D0072,chronic obstructive pulmonary disease,Kaminski_2020
+D0018,normal,Kaminski_2020
+D0456,normal,Gomperts_2021
+D0002,normal,Kaminski_2020
+D0092,normal,Kaminski_2020
+D0008,normal,Kaminski_2020
+D0093,normal,Kaminski_2020
+D0075,normal,Kaminski_2020
+D0479,normal,Schiller_2020
+D0474,normal,Schiller_2020
+D0356,normal,Shalek_2018
+D0019,normal,Kaminski_2020
+D0448,cystic fibrosis,Gomperts_2021
+D0377,normal,Banovich_Kropski_2020
+D0293,normal,Meyer_Nikolic_2022
+D0244,normal,Eils_2020
+D0420,non-specific interstitial pneumonia,Banovich_Kropski_2020
+D0266,normal,Meyer_Nikolic_2022
+D0291,normal,Meyer_Nikolic_2022
+D0135,pneumonia,Lambrechts_2021
+D0234,normal,Zhang_2021
+D0017,normal,Kaminski_2020
+D0422,hypersensitivity pneumonitis,Banovich_Kropski_2020
+D0247,cystic fibrosis,Gomperts_2021
+D0221,normal,Nawijn_2021
+D0160,normal,Gomperts_2021
+D0457,normal,Lafyatis_Rojas_2019
+D0477,normal,Schiller_2020
+D0245,cystic fibrosis,Gomperts_2021
+D0147,COVID-19,Lambrechts_2021
+D0161,cystic fibrosis,Gomperts_2021
+D0062,chronic obstructive pulmonary disease,Kaminski_2020
+D0449,normal,Gomperts_2021
+D0286,normal,Meyer_Nikolic_2022
+D0189,COVID-19,Regev_2021
+D0099,normal,Meyer_2021
+D0431,pulmonary fibrosis,Banovich_Kropski_2020
+D0346,chronic rhinitis,Shalek_2018
+D0319,COVID-19,Zhang_2021
+D0401,normal,Banovich_Kropski_2020
+D0357,chronic rhinitis,Shalek_2018
+D0381,normal,Banovich_Kropski_2020
+D0260,cystic fibrosis,Gomperts_2021
+D0411,normal,Banovich_Kropski_2020
+D0290,normal,Meyer_Nikolic_2022
+D0344,chronic rhinitis,Shalek_2018
+D0139,COVID-19,Lambrechts_2021
+D0249,cystic fibrosis,Gomperts_2021
+D0028,chronic obstructive pulmonary disease,Kaminski_2020
+D0144,COVID-19,Lambrechts_2021
+D0480,normal,Schiller_2020
+D0074,normal,Kaminski_2020
+D0253,normal,Schultze_unpubl
+D0158,cystic fibrosis,Gomperts_2021
+D0168,cystic fibrosis,Gomperts_2021
+D0405,normal,Banovich_Kropski_2020
+D0398,normal,Banovich_Kropski_2020
+D0143,pneumonia,Lambrechts_2021
+D0149,cystic fibrosis,Gomperts_2021
+D0076,normal,Teichmann_Meyer_2019
+D0250,cystic fibrosis,Gomperts_2021
+D0156,cystic fibrosis,Gomperts_2021
+D0165,cystic fibrosis,Gomperts_2021
+D0415,normal,Banovich_Kropski_2020
