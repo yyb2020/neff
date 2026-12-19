@@ -37,3 +37,7 @@ The COVID-19 comparison is graded `limited` across the atlas. The [cell-type ana
 | `neff check --help` | Show options for `check`. |
 
 [Python documentation](neff-python/README.md) · [R installation and examples](neff-r/README.md) · [MIT licence](LICENSE)
+
+## Contact
+
+For questions about the software or analyses, please contact Ya-Bing Yang (yangyabing111@163.com).
